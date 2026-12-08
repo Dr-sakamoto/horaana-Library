@@ -127,6 +127,21 @@
       "portrait": "kant"
     },
     {
+      "slug": "owen-new-view",
+      "title": "新社会観",
+      "author": "オーウェン",
+      "authorDates": "1771–1858",
+      "year": 1813,
+      "language": "英語",
+      "range": "全訳",
+      "originalTitle": "A New View of Society; or, Essays on the Principle of the Formation of the Human Character, and the Application of the Principle to Practice",
+      "description": "ロバート・オーウェン『新社会観』全文を、英語原典から日本語に無料で翻訳。「どんな性格でも、ふさわしい手段を用いれば、どんな共同体にも与えることができる」。ニュー・ラナークの実践から性格形成の原理を説いた、空想的社会主義の古典。",
+      "shelfNote": "「どんな性格でも、ふさわしい手段を用いれば、どんな共同体にも与えることができる」。",
+      "updated": "2026-12-08",
+      "genre": "政治・経済思想",
+      "portrait": "owen"
+    },
+    {
       "slug": "marx-manifest",
       "title": "共産党宣言",
       "author": "マルクス、エンゲルス",
