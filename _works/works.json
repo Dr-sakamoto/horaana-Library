@@ -170,6 +170,22 @@
       "updated": "2026-11-07",
       "genre": "現代思想",
       "portrait": "freud"
+    },
+    {
+      "slug": "wittgenstein-tractatus",
+      "title": "論理哲学論考",
+      "author": "ウィトゲンシュタイン",
+      "authorDates": "1889–1951",
+      "year": 1921,
+      "language": "ドイツ語",
+      "range": "全訳",
+      "originalTitle": "Logisch-philosophische Abhandlung (Tractatus Logico-Philosophicus)",
+      "description": "ウィトゲンシュタイン『論理哲学論考』全文を、ドイツ語原典から日本語に無料で翻訳。「世界は、成り立っていることのすべてである」「語りえないことについては、沈黙しなければならない」。言語の限界を引く、20世紀哲学の古典。",
+      "shelfNote": "「語りえないことについては、沈黙しなければならない」。",
+      "updated": "2026-12-19",
+      "genre": "現代思想",
+      "portrait": "wittgenstein",
+      "ogpNote": "「世界は、成り立っていることのすべてである」。"
     }
   ],
   "genres": {
