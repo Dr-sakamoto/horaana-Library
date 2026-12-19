@@ -482,6 +482,45 @@ body.vertical .author-note {
     text-indent: 0;
 }
 
+/* 本文中の図(inline SVG。色は文字色に合わせる)と、真理表のような小さな表 */
+.pages .figure {
+    margin: 1em 0;
+    text-align: center;
+    text-indent: 0;
+    break-inside: avoid;
+}
+
+body.vertical .pages .figure {
+    margin: 0 1em;
+}
+
+.pages .figure svg {
+    max-width: 100%;
+    max-height: 100%;
+    height: auto;
+}
+
+.pages table.truth {
+    border-collapse: collapse;
+    margin: 1em 0;
+    font-size: .9em;
+    break-inside: avoid;
+}
+
+body.vertical .pages table.truth {
+    margin: 0 1em;
+}
+
+.pages table.truth th,
+.pages table.truth td {
+    padding: .1em .5em;
+    text-align: center;
+}
+
+.pages table.truth th {
+    border-bottom: 1px solid var(--ink-soft);
+}
+
 /* --- 読み終わり --- */
 .the-end {
     break-before: column;
