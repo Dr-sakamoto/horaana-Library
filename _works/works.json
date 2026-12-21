@@ -127,6 +127,21 @@
       "portrait": "kant"
     },
     {
+      "slug": "kant-perpetual-peace",
+      "title": "永遠平和のために",
+      "author": "カント",
+      "authorDates": "1724–1804",
+      "year": 1795,
+      "language": "ドイツ語",
+      "range": "全訳",
+      "originalTitle": "Zum ewigen Frieden. Ein philosophischer Entwurf",
+      "description": "カント『永遠平和のために』の全文を、ドイツ語原典から日本語に無料で翻訳。常備軍の廃止、共和的な体制、自由な国家の連合、世界市民法を説く、戦争をなくすための哲学的な草案。",
+      "shelfNote": "「各国家における市民的体制は、共和的でなければならない」。",
+      "updated": "2026-12-22",
+      "genre": "ドイツ観念論",
+      "portrait": "kant"
+    },
+    {
       "slug": "owen-new-view",
       "title": "新社会観",
       "author": "オーウェン",
