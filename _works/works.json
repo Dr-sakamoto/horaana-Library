@@ -38,6 +38,21 @@
       "portrait": "plato"
     },
     {
+      "slug": "epicurus-menoeceus",
+      "title": "メノイケウス宛の手紙",
+      "author": "エピクロス",
+      "authorDates": "前341–前270",
+      "year": "前300",
+      "language": "ギリシア語",
+      "range": "全訳",
+      "originalTitle": "Ἐπιστολὴ πρὸς Μενοικέα",
+      "description": "エピクロス『メノイケウス宛の手紙』の全文を、ギリシア語原典から日本語に無料で翻訳。「死はわたしたちにとって何ものでもない」。快楽とは身体に苦痛がなく魂が乱されていないことだと説く、幸福についての短い手紙。",
+      "shelfNote": "「死はわたしたちにとって何ものでもない」。",
+      "updated": "2026-12-21",
+      "genre": "古代哲学",
+      "portrait": "epicurus"
+    },
+    {
       "slug": "seneca-brevitate",
       "title": "人生の短さについて",
       "author": "セネカ",
