@@ -157,6 +157,21 @@
       "portrait": "marx"
     },
     {
+      "slug": "zarathustra",
+      "title": "ツァラトゥストラはかく語りき",
+      "author": "ニーチェ",
+      "authorDates": "1844–1900",
+      "year": 1883,
+      "language": "ドイツ語",
+      "range": "全訳",
+      "originalTitle": "Also sprach Zarathustra. Ein Buch für Alle und Keinen",
+      "description": "ニーチェ『ツァラトゥストラはかく語りき』全文を、ドイツ語原典から日本語に無料で翻訳。「神は死んだ」「わたしはあなたがたに超人を教えよう」。山を下りた賢者が人々に語りかける、哲学の物語。",
+      "shelfNote": "「人間とは、乗り越えられるべき何ものかである」。",
+      "updated": "2026-12-28",
+      "genre": "実存哲学",
+      "portrait": "nietzsche"
+    },
+    {
       "slug": "freud-difficulty",
       "title": "精神分析のある困難",
       "author": "フロイト",
