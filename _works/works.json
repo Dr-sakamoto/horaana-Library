@@ -157,6 +157,21 @@
       "portrait": "marx"
     },
     {
+      "slug": "kierkegaard-sickness",
+      "title": "死に至る病",
+      "author": "キルケゴール",
+      "authorDates": "1813–1855",
+      "year": 1849,
+      "language": "デンマーク語",
+      "range": "全訳",
+      "originalTitle": "Sygdommen til Døden",
+      "description": "キルケゴール『死に至る病』全文を、デンマーク語原典から日本語に無料で翻訳。「死に至る病とは絶望である」「自己とは、自分自身にかかわる関係である」。絶望の諸形態をたどり、神の前に立つ自己を描く実存思想の古典。",
+      "shelfNote": "「死に至る病とは絶望である」。",
+      "updated": "2026-12-29",
+      "genre": "実存哲学",
+      "portrait": "kierkegaard"
+    },
+    {
       "slug": "freud-difficulty",
       "title": "精神分析のある困難",
       "author": "フロイト",
