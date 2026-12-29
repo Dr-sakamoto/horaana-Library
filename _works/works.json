@@ -38,6 +38,21 @@
       "portrait": "plato"
     },
     {
+      "slug": "aristotle-poetics",
+      "title": "詩学",
+      "author": "アリストテレス",
+      "authorDates": "前384–前322",
+      "year": "前335",
+      "language": "ギリシア語",
+      "range": "全訳",
+      "originalTitle": "Περὶ ποιητικῆς",
+      "description": "アリストテレス『詩学』の全文を、ギリシア語原典から日本語に無料で翻訳。「詩作は、歴史よりも哲学的であり、より重要なものである」。模倣、筋、逆転と認知、カタルシス。悲劇と物語の作り方を論じた、文学理論の出発点。",
+      "shelfNote": "「詩作は、歴史よりも哲学的であり、より重要なものである」。",
+      "updated": "2026-12-29",
+      "genre": "古代哲学",
+      "portrait": "aristotle"
+    },
+    {
       "slug": "seneca-brevitate",
       "title": "人生の短さについて",
       "author": "セネカ",
