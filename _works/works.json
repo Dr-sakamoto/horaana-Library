@@ -38,6 +38,21 @@
       "portrait": "plato"
     },
     {
+      "slug": "plato-meno",
+      "title": "メノン",
+      "author": "プラトン",
+      "authorDates": "前427–前347",
+      "year": "前385",
+      "language": "ギリシア語",
+      "range": "全訳",
+      "originalTitle": "Μένων",
+      "description": "プラトン『メノン』の全文を、ギリシア語原典から日本語に無料で翻訳。「徳は教えられるものなのでしょうか」。知らないものをどうして探究できるのか。学ぶとは想い起こすことだと説く想起説と、召使の少年との幾何学の問答で知られる対話篇。",
+      "shelfNote": "「徳は教えられるものなのでしょうか」。",
+      "updated": "2026-12-30",
+      "genre": "古代哲学",
+      "portrait": "plato"
+    },
+    {
       "slug": "seneca-brevitate",
       "title": "人生の短さについて",
       "author": "セネカ",
