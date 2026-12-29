@@ -277,6 +277,7 @@ footer {
 .book-cover[data-cover="owen-new-view"] { --cover: #10a760; --len: 4; --alen: 5; --glen: 7; background-image: url(art/owen-cover.png); }
 .book-cover[data-cover="marx-manifest"] { --cover: #10a760; --len: 5; --alen: 10; --glen: 7; background-image: url(art/marx-cover.png); }
 .book-cover[data-cover="freud-difficulty"] { --cover: #dfb100; --len: 9; --alen: 4; --glen: 4; background-image: url(art/freud-cover.png); }
+.book-cover[data-cover="wittgenstein-tractatus"] { --cover: #dfb100; --len: 6; --alen: 10; --glen: 4; background-image: url(art/wittgenstein-cover.png); }
 /* ここまで自動生成 */
 
 /* --- ユーザー別の本棚 --- */
