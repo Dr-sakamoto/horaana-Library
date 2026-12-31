@@ -127,6 +127,21 @@
       "portrait": "descartes"
     },
     {
+      "slug": "rousseau-contrat-social",
+      "title": "社会契約論",
+      "author": "ルソー",
+      "authorDates": "1712–1778",
+      "year": 1762,
+      "language": "フランス語",
+      "range": "全訳",
+      "originalTitle": "Du contract social ; ou, Principes du droit politique",
+      "description": "ルソー『社会契約論』全文を、フランス語原典から日本語に無料で翻訳。「人間は自由なものとして生まれた。しかも、いたるところで鎖につながれている」。一般意志と人民主権を説き、近代民主主義の礎となった古典。",
+      "shelfNote": "「人間は自由なものとして生まれた。しかも、いたるところで鎖につながれている」。",
+      "updated": "2027-01-01",
+      "genre": "政治・経済思想",
+      "portrait": "rousseau"
+    },
+    {
       "slug": "kant-aufklaerung",
       "title": "啓蒙とは何か",
       "author": "カント",
