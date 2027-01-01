@@ -201,6 +201,32 @@ body.vertical .pages h2 {
     margin: 0 2em 0 1em;
 }
 
+/* 章の中の小見出し(原典の欄外の見出しなど) */
+.pages h3 {
+    font-size: 1em;
+    font-weight: 700;
+    margin: 1.5em 0 .5em;
+    break-after: avoid;
+}
+
+body.vertical .pages h3 {
+    margin: 0 1.5em 0 .5em;
+}
+
+/* 枝分かれの表(学問の分類など)。data-level の深さだけ字下げする */
+.pages .tree {
+    text-indent: 0;
+}
+
+.pages .tree[data-level="1"] { padding-inline-start: 1em; }
+.pages .tree[data-level="2"] { padding-inline-start: 2em; }
+.pages .tree[data-level="3"] { padding-inline-start: 3em; }
+.pages .tree[data-level="4"] { padding-inline-start: 4em; }
+.pages .tree[data-level="5"] { padding-inline-start: 5em; }
+.pages .tree[data-level="6"] { padding-inline-start: 6em; }
+.pages .tree[data-level="7"] { padding-inline-start: 7em; }
+.pages .tree[data-level="8"] { padding-inline-start: 8em; }
+
 /* 本文の区切り番号(①、（21）など)。縦書きでは数字を縦中横にする */
 .num {
     color: var(--ink-soft);
