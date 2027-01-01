@@ -66,10 +66,10 @@
         var h = document.getElementById('title');
         h.textContent = '「' + title + '」';
         document.getElementById('note').textContent = q.get('note') || '';
-        // 作品名を枠(幅 640px)に収める:まず1行のまま字を小さくし、54px でも入らなければ2行にする
+        // 作品名を枠(幅 640px)に収める:まず1行のまま字を小さくし、50px でも入らなければ2行にする
         var size = 84;
         h.style.whiteSpace = 'nowrap';
-        while (size > 54 && h.getBoundingClientRect().width > 640) { size -= 2; h.style.fontSize = size + 'px'; }
+        while (size > 50 && h.getBoundingClientRect().width > 640) { size -= 2; h.style.fontSize = size + 'px'; }
         if (h.getBoundingClientRect().width > 640) {
             h.style.whiteSpace = 'normal'; h.style.maxWidth = '640px'; size = 66; h.style.fontSize = size + 'px';
             while (size > 40 && h.getBoundingClientRect().height > size * 2.9) { size -= 2; h.style.fontSize = size + 'px'; }
