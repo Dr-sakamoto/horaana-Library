@@ -127,6 +127,21 @@
       "portrait": "descartes"
     },
     {
+      "slug": "hobbes-leviathan",
+      "title": "リヴァイアサン",
+      "author": "ホッブズ",
+      "authorDates": "1588–1679",
+      "year": 1651,
+      "language": "英語",
+      "range": "全訳",
+      "originalTitle": "Leviathan, or the Matter, Forme, & Power of a Common-wealth Ecclesiasticall and Civill",
+      "description": "ホッブズ『リヴァイアサン』全文を、英語原典から日本語に無料で翻訳。「万人の万人に対する戦争」から逃れるため、人々は信約によって国家という「人工の人間」を造る。近代政治哲学の出発点となった古典。",
+      "shelfNote": "「人間の生は、孤独で、貧しく、卑しく、野蛮で、短い」。",
+      "updated": "2027-01-01",
+      "genre": "政治・経済思想",
+      "portrait": "hobbes"
+    },
+    {
       "slug": "kant-aufklaerung",
       "title": "啓蒙とは何か",
       "author": "カント",
