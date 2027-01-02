@@ -38,6 +38,21 @@
       "portrait": "plato"
     },
     {
+      "slug": "epicurus-menoeceus",
+      "title": "メノイケウス宛の手紙",
+      "author": "エピクロス",
+      "authorDates": "前341–前270",
+      "year": "前300",
+      "language": "ギリシア語",
+      "range": "全訳",
+      "originalTitle": "Ἐπιστολὴ πρὸς Μενοικέα",
+      "description": "エピクロス『メノイケウス宛の手紙』の全文を、ギリシア語原典から日本語に無料で翻訳。「死はわたしたちには何のかかわりもない」。快楽とは身体に苦痛がなく魂が乱されていないことだと説く、幸福についての短い手紙。",
+      "shelfNote": "「死はわたしたちには何のかかわりもない」。",
+      "updated": "2026-12-31",
+      "genre": "古代哲学",
+      "portrait": "epicurus"
+    },
+    {
       "slug": "seneca-brevitate",
       "title": "人生の短さについて",
       "author": "セネカ",
@@ -127,6 +142,21 @@
       "portrait": "kant"
     },
     {
+      "slug": "kant-perpetual-peace",
+      "title": "永遠平和のために",
+      "author": "カント",
+      "authorDates": "1724–1804",
+      "year": 1795,
+      "language": "ドイツ語",
+      "range": "全訳",
+      "originalTitle": "Zum ewigen Frieden. Ein philosophischer Entwurf",
+      "description": "カント『永遠平和のために』の全文を、ドイツ語原典から日本語に無料で翻訳。常備軍の廃止、共和的な体制、自由な国家の連合、世界市民法を説く、戦争をなくすための哲学的な草案。",
+      "shelfNote": "「各国家における市民的体制は、共和的でなければならない」。",
+      "updated": "2026-12-22",
+      "genre": "ドイツ観念論",
+      "portrait": "kant"
+    },
+    {
       "slug": "owen-new-view",
       "title": "新社会観",
       "author": "オーウェン",
@@ -167,9 +197,24 @@
       "originalTitle": "Sygdommen til Døden",
       "description": "キルケゴール『死に至る病』全文を、デンマーク語原典から日本語に無料で翻訳。「死に至る病とは絶望である」「自己とは、自分自身にかかわる関係である」。絶望の諸形態をたどり、神の前に立つ自己を描く実存思想の古典。",
       "shelfNote": "「死に至る病とは絶望である」。",
-      "updated": "2026-12-29",
+      "updated": "2027-01-02",
       "genre": "実存哲学",
       "portrait": "kierkegaard"
+    },
+    {
+      "slug": "zarathustra",
+      "title": "ツァラトゥストラはかく語りき",
+      "author": "ニーチェ",
+      "authorDates": "1844–1900",
+      "year": 1883,
+      "language": "ドイツ語",
+      "range": "全訳",
+      "originalTitle": "Also sprach Zarathustra. Ein Buch für Alle und Keinen",
+      "description": "ニーチェ『ツァラトゥストラはかく語りき』全文を、ドイツ語原典から日本語に無料で翻訳。「神は死んだ」「わたしはあなたがたに超人を教えよう」。山を下りた賢者が人々に語りかける、哲学の物語。",
+      "shelfNote": "「人間とは、乗り越えられるべき何ものかである」。",
+      "updated": "2027-01-02",
+      "genre": "実存哲学",
+      "portrait": "nietzsche"
     },
     {
       "slug": "freud-difficulty",
@@ -185,6 +230,22 @@
       "updated": "2026-11-07",
       "genre": "現代思想",
       "portrait": "freud"
+    },
+    {
+      "slug": "wittgenstein-tractatus",
+      "title": "論理哲学論考",
+      "author": "ウィトゲンシュタイン",
+      "authorDates": "1889–1951",
+      "year": 1921,
+      "language": "ドイツ語",
+      "range": "全訳",
+      "originalTitle": "Logisch-philosophische Abhandlung (Tractatus Logico-Philosophicus)",
+      "description": "ウィトゲンシュタイン『論理哲学論考』全文を、ドイツ語原典から日本語に無料で翻訳。「世界は、成り立っていることのすべてである」「語りえないことについては、沈黙しなければならない」。言語の限界を引く、20世紀哲学の古典。",
+      "shelfNote": "「語りえないことについては、沈黙しなければならない」。",
+      "updated": "2026-12-30",
+      "genre": "現代思想",
+      "portrait": "wittgenstein",
+      "ogpNote": "「世界は、成り立っていることのすべてである」。"
     }
   ],
   "genres": {

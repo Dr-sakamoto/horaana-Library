@@ -268,16 +268,20 @@ footer {
 /* 表紙の色。_works/works.json の genre(genres の色)から作る */
 /* ここから自動生成(_tools/build.mjs) */
 .book-cover[data-cover="plato-apology"] { --cover: #e15955; --len: 8; --alen: 4; --glen: 4; background-image: url(art/plato-cover.png); }
+.book-cover[data-cover="epicurus-menoeceus"] { --cover: #e15955; --len: 10; --alen: 5; --glen: 4; background-image: url(art/epicurus-cover.png); }
 .book-cover[data-cover="seneca-brevitate"] { --cover: #e15955; --len: 9; --alen: 3; --glen: 4; background-image: url(art/seneca-cover.png); }
 .book-cover[data-cover="epictetus-enchiridion"] { --cover: #e15955; --len: 13; --alen: 6; --glen: 4; }
 .book-cover[data-cover="aurelius-meditations"] { --cover: #e15955; --len: 3; --alen: 11; --glen: 4; background-image: url(art/aurelius-cover.png); }
 .book-cover[data-cover="machiavelli-principe"] { --cover: #a56cde; --len: 3; --alen: 7; --glen: 8; background-image: url(art/machiavelli-cover.png); }
 .book-cover[data-cover="descartes-methode"] { --cover: #438af1; --len: 4; --alen: 4; --glen: 4; background-image: url(art/descartes-cover.png); }
 .book-cover[data-cover="kant-aufklaerung"] { --cover: #139cb6; --len: 6; --alen: 3; --glen: 6; background-image: url(art/kant-cover.png); }
+.book-cover[data-cover="kant-perpetual-peace"] { --cover: #139cb6; --len: 8; --alen: 3; --glen: 6; background-image: url(art/kant-cover.png); }
 .book-cover[data-cover="owen-new-view"] { --cover: #10a760; --len: 4; --alen: 5; --glen: 7; background-image: url(art/owen-cover.png); }
 .book-cover[data-cover="marx-manifest"] { --cover: #10a760; --len: 5; --alen: 10; --glen: 7; background-image: url(art/marx-cover.png); }
 .book-cover[data-cover="kierkegaard-sickness"] { --cover: #d85891; --len: 5; --alen: 6; --glen: 4; background-image: url(art/kierkegaard-cover.png); }
+.book-cover[data-cover="zarathustra"] { --cover: #d85891; --len: 14; --alen: 4; --glen: 4; background-image: url(art/nietzsche-cover.png); }
 .book-cover[data-cover="freud-difficulty"] { --cover: #dfb100; --len: 9; --alen: 4; --glen: 4; background-image: url(art/freud-cover.png); }
+.book-cover[data-cover="wittgenstein-tractatus"] { --cover: #dfb100; --len: 6; --alen: 10; --glen: 4; background-image: url(art/wittgenstein-cover.png); }
 /* ここまで自動生成 */
 
 /* --- ユーザー別の本棚 --- */
